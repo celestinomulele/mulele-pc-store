@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>MULELE-PC | Laptops disponíveis</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand logo-brand" href="#"><img src="assets/mulele-pc-logo.png" alt="MULELE-PC — Computadores, Tecnologia e Soluções"></a>
+    <nav><a href="#catalogo">Laptops</a><a href="#como-funciona">Como reservar</a><a href="#levantamento">Levantamento</a></nav>
+    <a class="cart-link" href="#reserva">A minha reserva <b id="cart-count">0</b></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">EQUIPAMENTOS SELECCIONADOS</span>
+        <h1>O próximo computador<br><em>começa aqui.</em></h1>
+        <p>Explore os laptops disponíveis, consulte as fotografias e reserve a quantidade pretendida.</p>
+        <a class="primary-btn" href="#catalogo">Ver laptops disponíveis <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb"></div><div class="laptop"><div class="screen"><span>MULELE<br><b>PC.</b></span></div><div class="base"></div></div>
+        <div class="hero-tag">HP · DELL · LENOVO · MACBOOK</div>
+      </div>
+    </section>
+
+    <section class="notice-strip">
+      <span class="notice-icon">!</span>
+      <p><strong>Atenção às reservas:</strong> após reservar, o pagamento deve ser efectuado no prazo máximo de <strong>4 horas do dia útil em vigor</strong>. O pagamento e o levantamento são presenciais.</p>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="section-heading"><div><span class="eyebrow">CATÁLOGO</span><h2>Laptops disponíveis</h2></div><span class="muted" id="product-total"></span></div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Pesquisar marca ou modelo..." aria-label="Pesquisar laptops">
+        <select id="brand-filter" aria-label="Filtrar por marca"><option value="">Todas as marcas</option><option>HP</option><option>Dell</option><option>Lenovo</option><option>MacBook</option></select>
+      </div>
+      <div class="product-grid" id="products"></div>
+    </section>
+
+    <section class="how-section" id="como-funciona">
+      <span class="eyebrow">SIMPLES E TRANSPARENTE</span><h2>Como funciona a reserva?</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Escolha</h3><p>Veja as fotografias, características, preço e unidades disponíveis.</p></article>
+        <article><span>02</span><h3>Reserve</h3><p>Indique a quantidade e o seu número de telemóvel. O contacto é obrigatório.</p></article>
+        <article><span>03</span><h3>Pague e levante</h3><p>Conclua o pagamento presencialmente dentro do prazo indicado e levante na loja.</p></article>
+      </div>
+    </section>
+
+    <section class="reservation-section" id="reserva">
+      <div class="reservation-intro">
+        <span class="eyebrow">PEDIDO DE RESERVA</span><h2>A sua selecção</h2>
+        <p>Confirme os equipamentos e as quantidades antes de enviar o pedido.</p>
+        <div class="deadline"><strong>Prazo de pagamento</strong><p>Até 4 horas do dia útil em vigor, contadas a partir da confirmação da reserva. Reservas não pagas dentro do prazo poderão ser canceladas e os equipamentos voltarão a ficar disponíveis.</p></div>
+        <div class="pickup-note"><strong>Pagamento e levantamento presenciais</strong><p>Na loja MULELE-PC ou na Gráfica OTCHISSOLA: no cruzamento a seguir à Lavandaria X, antes do Hotel Lubango.</p></div>
+      </div>
+      <div class="reservation-card">
+        <div id="cart-items" class="cart-items"><p class="empty">Ainda não adicionou laptops à reserva.</p></div>
+        <div class="cart-total"><span>Total estimado</span><strong id="cart-total">0 Kz</strong></div>
+        <form id="reservation-form">
+          <label for="customer-name">Nome (opcional)</label>
+          <input id="customer-name" name="name" autocomplete="name" placeholder="O seu nome">
+          <label for="customer-phone">Número de telemóvel <i>obrigatório</i></label>
+          <input id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="+244 9XX XXX XXX" required>
+          <label class="consent"><input type="checkbox" id="terms" required><span>Confirmo que compreendi o prazo de pagamento de 4 horas do dia útil em vigor e que o pagamento/levantamento são presenciais.</span></label>
+          <button class="submit-btn" type="submit">Enviar pedido de reserva <span>→</span></button>
+          <p class="form-hint" id="form-message" role="status">O pedido será preparado para envio pelo WhatsApp da MULELE-PC.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand logo-brand" href="#"><img src="assets/mulele-pc-logo.png" alt="MULELE-PC — Computadores, Tecnologia e Soluções"></a><p>© <span id="year"></span> MULELE-PC. Todos os direitos reservados.</p></footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Fechar">×</button><button class="lightbox-prev" aria-label="Fotografia anterior">‹</button><img id="lightbox-image" alt="Fotografia ampliada do laptop"><button class="lightbox-next" aria-label="Fotografia seguinte">›</button><p id="lightbox-caption"></p></div>
+  <script src="config.js"></script><script src="products.js"></script><script src="app.js"></script>
+</body>
+</html>
